@@ -1,0 +1,5 @@
+gymnasium[box2d]==1.4.0
+torch==2.14.1
+numpy
+matplotlib
+jupyterlab
